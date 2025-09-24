@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FutureTech Learning Zone</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" /> 
+<!-- Vanta.js + Three.js CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+</head>
+<body>
+<div id="vanta-bg"></div>
+<!-- Navigation Bar -->
+<nav class="navbar">
+  <div class="logo">FutureTech</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#courses">Courses</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+  <!-- Header / Hero -->
+  <section class="hero glass" id="home" data-aos="fade-up">
+    <h1>Welcome to FutureTech Learning Zone</h1>
+    <p>Empowering the Future through Technology</p>
+    <a href="#contact" class="btn">Get Started</a>
+  </section>
+  <!-- About -->
+  <section class="about gradient-bg" id="about" data-aos="fade-right">
+    <h2>About Us</h2>
+    <p>FutureTech is KKR’s leading learning zone where young minds dive into the world of coding, robotics, and future-ready skills.</p>
+    <ul>
+      <li>✅ Interactive Classes</li>
+      <li>✅ Certified Trainers</li>
+      <li>✅ Project-Based Learning</li>
+      <li>✅ Friendly Environment</li>
+    </ul>
+  </section>
+<section class="features" id="features">
+  <h2 data-aos="fade-up">Our Key Features</h2>
+  <div class="feature-grid">
+    <div class="feature" data-aos="fade-up" data-aos-delay="200">
+      <img src="https://img.icons8.com/color/96/source-code.png" alt="Hands-On Learning" />
+      <h3>Hands-On Learning</h3>
+      <p>Project-based workshops that build real skills.</p>
+    </div>
+    <div class="feature" data-aos="fade-up" data-aos-delay="400">
+      <img src="https://img.icons8.com/color/96/classroom.png" alt="Certified Trainers" />
+      <h3>Certified Trainers</h3>
+      <p>Industry professionals guiding every step.</p>
+    </div>
+    <div class="feature" data-aos="fade-up" data-aos-delay="600">
+      <img src="https://img.icons8.com/color/96/conference-call.png" alt="Small Classes" />
+      <h3>Small Classes</h3>
+      <p>Personal attention in groups of max 10 students.</p>
+    </div>
+  </div>
+</section>
+  <!-- Courses -->
+  <section class="courses image-bg" id="courses" data-aos="fade-left">
+    <h2>Courses We Offer</h2>
+    <ul>
+      <li>💻 Coding for Kids (Scratch, Python)</li>
+      <li>🤖 Robotics & Arduino</li>
+      <li>📱 App Development</li>
+      <li>🌐 Web Development (HTML, CSS, JS)</li>
+      <li>🎮 Game Design</li>
+      <li>🧠 AI & Machine Learning for Beginners</li>
+    </ul>
+  </section>
+  <!-- Testimonials -->
+  <section class="testimonials gradient-bg" id="testimonials" data-aos="fade-up">
+    <h2>What Parents & Students Say</h2>
+    <div class="testimonial-list">
+      <div class="testimonial">
+        <p>“My son loved the robotics class! Very interactive and fun.”</p>
+        <span>— Priya, Parent</span>
+      </div>
+      <div class="testimonial">
+        <p>“Learned more here in one month than in my school’s computer class!”</p>
+        <span>— Rohan, 12 y/o Student</span>
+      </div>
+    </div>
+  </section>
+  <!-- Contact -->
+  <section class="contact glass" id="contact" data-aos="zoom-in">
+    <h2>Contact Us</h2>
+    <p>📍 Sector 5, KKR</p>
+    <p>📞 +91-9863561480</p>
+    <p>📧 futuretechkkr@gmail.com</p>
+  </section>
+  <!-- Footer -->
+<footer class="site-footer" data-aos="fade-up">
+  <div class="footer-container">
+    <div class="footer-info">
+      <h3>FutureTech Learning Zone</h3>
+      <p>Sector 5, KKR</p>
+      <p>📞 +91-9863561480</p>
+      <p>📧 futuretechkkr@gmail.com</p>
+    </div>
+    <div class="footer-social">
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <img src="https://img.icons8.com/fluency/48/facebook.png" alt="Facebook Icon" />
+        <span>Facebook</span>
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <img src="https://img.icons8.com/fluency/48/instagram-new.png" alt="Instagram Icon" />
+        <span>Instagram</span>
+      </a>
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+        <img src="https://img.icons8.com/fluency/48/twitter.png" alt="Twitter Icon" />
+        <span>Twitter</span>
+      </a>
+    </div>
+  </div>
+  <p class="footer-copy">© 2025 FutureTech Learning Zone. All rights reserved.</p>
+</footer>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+<script>
+  function toggleMenu() {
+    console.log("🔀 toggleMenu called");   // ← debug log
+    const navLinks = document.getElementById("navLinks");
+    navLinks.classList.toggle("show");
+    console.log("Classes now:", navLinks.className);
+  }
+</script>
+<button id="backTop" title="Back to top">↑</button>
+<script>
+  const btn = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    btn.style.display = window.scrollY > 300 ? 'block' : 'none';
+  });
+  btn.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+</script>
+<script>
+  // Highlight nav link on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let fromTop = window.scrollY + 100;
+    sections.forEach(sec => {
+      if (sec.offsetTop <= fromTop && sec.offsetTop + sec.offsetHeight > fromTop) {
+        navLinks.forEach(link => {
+          link.classList.toggle('active', link.getAttribute('href') === '#' + sec.id);
+        });
+      }
+    });
+  });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+<script>
+  VANTA.WAVES({
+    el: "#vanta-bg",
+    mouseControls: true,
+    touchControls: true,
+    minHeight: 200.0,
+    minWidth: 200.0,
+    scale: 1.0,
+    scaleMobile: 1.0,
+    color: 0x1a73e8,
+    shininess: 50.0,
+    waveHeight: 20.0,
+    waveSpeed: 1.0,
+    zoom: 0.85
+  });
+</script>
+</body>
+</html>
+‎style.css‎
++313
+Lines changed: 313 additions & 0 deletions
+Original file line number	Diff line number	Diff line change
+@@ -0,0 +1,313 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+}
+/* Vanta Background */
+#vanta-bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  top: 0;
+  left: 0;
+}
+/* Reusable Glassmorphism Class */
+.glass {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background-clip: padding-box;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+.gradient-bg {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+}
+.pattern-bg {
+  background-color: #1a1a1a;
+  background-image: radial-gradient(#333 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+}
+.image-bg {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+              url('https://source.unsplash.com/1600x900/?technology,code');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(5px);
+  padding: 6px 16px;
+  position: relative;
+  top: 0;
+  z-index: 100;
+  border-radius: 10px;
+}
+.navbar .logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+/* Hero Section */
+.hero {
+  text-align: center;
+  color: white;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+/* Button */
+.btn {
+  display: inline-block;
+  background-color: #ff9900;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.btn:hover {
+  background-color: #ffaa33;
+}
+/* Sections */
+section {
+  padding: 4rem 2rem;
+  text-align: center;
+}
+h2 {
+  color: #0072ff;
+  margin-bottom: 1rem;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+ul li {
+  margin: 0.5rem 0;
+}
+/* Features */
+.features {
+  background-color: #f0f8ff;
+}
+.feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+.feature {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 250px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+.feature:hover {
+  transform: translateY(-10px);
+}
+.feature img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 1rem;
+}
+.feature h3 {
+  font-size: 20px;
+  color: #0072ff;
+  margin-bottom: 10px;
+}
+.feature p {
+  font-size: 16px;
+  color: white;
+}
+/* Testimonials */
+.testimonials h2 {
+  color: #0072ff;
+  margin-bottom: 2rem;
+}
+.testimonial-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+.testimonial {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 8px;
+  padding: 1.5rem;
+  max-width: 300px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.testimonial p {
+  font-style: italic;
+  margin-bottom: 1rem;
+  color: white;
+}
+.testimonial span {
+  font-weight: bold;
+  color: #ccc;
+}
+/* Footer */
+.site-footer {
+  background-color: #222;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: auto;
+}
+.footer-info {
+  text-align: left;
+}
+.footer-social {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.footer-social a {
+  text-decoration: none;
+  color: white;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+.footer-social a:hover {
+  transform: scale(1.05);
+}
+/* Icon Hover Colors */
+.footer-social a[aria-label="Facebook"]:hover {
+  color: #4267B2;
+}
+.footer-social a[aria-label="Instagram"]:hover {
+  color: #E1306C;
+}
+.footer-social a[aria-label="Twitter"]:hover {
+  color: #1DA1F2;
+}
+.footer-copy {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #bbb;
+}
+/* Back To Top Button */
+#backTop {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  display: none;
+  background: #0072ff;
+  color: white;
+  border: none;
+  padding: .8rem 1rem;
+  font-size: 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
